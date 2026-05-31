@@ -106,3 +106,12 @@ const yearSpan = document.querySelector('.footer__copyright');
 const currentYear = new Date().getFullYear();
 yearSpan.innerHTML = yearSpan.innerHTML.replace('{currentYear}', currentYear);
 });
+
+const projectSlider = new Swiper(".project__slider", {
+  loop: true,
+  spaceBetween: 20,
+  navigation: {
+    nextEl: ".project-next",
+    prevEl: ".project-prev",
+  },
+});
